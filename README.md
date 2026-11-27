@@ -1,0 +1,2 @@
+# Hierarchical-Clustering-of-Criminal-Network-Relationship-Data-to-Reveal-Organizational-Structure
+An Unsupervised Machine Learning project using Agglomerative Hierarchical Clustering and Network Analysis to identify relationship patterns based on communication frequency and association strength. Built with Python, NetworkX, Scikit-learn and SciPy, using synthetic data for clustering and visualization.
